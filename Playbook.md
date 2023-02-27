@@ -6,4 +6,22 @@ An Ansible script. It specifies a list of plays and a collection of hosts to exe
 * A project can depend on external/shared roles with Requirements
 * A playbook can run in several ways
 
-![](images/playbook.png)
+```yaml
+---
+# Usage: ./motd.yml -l web -i <inventory>
+
+- name: Distribute message of the day
+  hosts: all
+  become: true
+  gather_facts: false
+
+  tasks:
+
+    - name: Copy motd from files
+      ansible.builtin.copy:
+        src: motd
+        dest: /etc/
+        owner: root
+        group: root
+        mode: '0644'
+```
