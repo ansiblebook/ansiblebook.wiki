@@ -1,0 +1,1 @@
+**Handlers** can be notified, by tasks, to execute once, when any of the tasks caused a change. This is typically used to restart services at the end of a playbook.
