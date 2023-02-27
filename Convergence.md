@@ -1,3 +1,5 @@
 A property of configuration management systems whereby the system will execute multiple times against a server in order to get the server to reach the desired state, with each execution bringing the server closer to the desired state. Convergence is most closely associated with the CFEngine configuration management system. Convergence doesn’t really apply to Ansible, which puts servers into desired states after a single execution.
 
+Where CI is modeled imperatively, as a "pipeline" with several steps in stages, CD is best modeled declarative, as a "desired state". We strive to: declare that state in version control, use it in "pull-mode", and reconcile it continuously. I.e. we define the systems' configuration and commit per state change, so this can be applied atomically.
+
 ![](images/converge.png)
