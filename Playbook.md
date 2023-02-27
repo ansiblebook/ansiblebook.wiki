@@ -7,7 +7,7 @@ An Ansible script. It specifies a list of plays and a collection of hosts to exe
 * A playbook can run in several ways
 
 
-##Example
+Example
 
 ```yaml
 ---
