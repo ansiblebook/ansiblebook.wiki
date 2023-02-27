@@ -1,4 +1,3 @@
 You can use Ansible automation for software deployment as well. When people talk about deployment, they are usually referring to the process of installing binaries or static assets (if necessary) from software written by developers, copying the required files to servers, adding configuration properties and environment variables, and starting services in a particular order. To deploy software reliably and secure, we separate delivery from deployment. Continuous integration (CI) means building and testing software on each commit, eventually delivering ("pushing") the validated version of the software to version control. We view (continuous) deployment as a distinct phenomenon, i.e. installing or upgrading the runtime software to the tested version, and configuring it to launch in the proper order to the desired state in staging and production environments.
 
-![](images/cfgmgt.png)
 
