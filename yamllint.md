@@ -1,0 +1,1 @@
+[yamllint rules](https://yamllint.readthedocs.io/en/stable/rules.html)
