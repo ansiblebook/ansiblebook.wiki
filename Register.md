@@ -1,0 +1,1 @@
+Variable _foo_ can be created by using the `register: foo` clause in a task.
