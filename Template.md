@@ -1,0 +1,2 @@
+Ansible can easily transfer files to remote systems but often it is desirable to substitute variables in other files. Variables may come from the  inventory, group vars, of facts. Templates use the Jinj2 template engine, and can also include logical constructs like loops and if statements.
+.
