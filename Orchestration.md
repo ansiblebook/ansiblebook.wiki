@@ -1,3 +1,3 @@
-Performing a series of tasks in a well-specified order on a collection of servers. Orchestration is often needed for performing deployments.
+**Orchestration **is the process of coordinating deployment when multiple remote servers are involved and things must happen in a specific order. For example, you might need to bring up the database before bringing up the web servers, or take web servers out of the load balancer one at a time to upgrade them without downtime. DeHaan designed Ansible from the ground up to be good at this, and to perform actions on multiple servers. Ansible has a refreshingly simple model for controlling the order in which actions happen. Ansible shines when it can orchestrate changes across disjunct pieces of IT infrastructure: network equipment, Linux servers, Kubernetes resources, databases, middleware, and other kinds of software. In short: Ansible is a remote for computers.
 
 ![](images/cfgmgt.png)
