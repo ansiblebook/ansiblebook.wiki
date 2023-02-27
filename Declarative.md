@@ -1,0 +1,1 @@
+A type of programming language in which the programmer describes the desired output, not the procedure for how to compute the output. Ansible’s playbooks are declarative. Terraform and SQL are nother examples of declarative languages. Contrast with procedural languages, such as C and bash.
