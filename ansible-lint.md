@@ -1,3 +1,3 @@
-Yamllint checks for syntax validity of YAML files, but also for weirdness like key repetition and cosmetic problems such as lines length, trailing spaces, indentation, etc. Yamllint helps creating uniform YAML files, and that is very useful when you share code.
+Ansible-lint was created by Will Thames as a static analysis tool for Ansible. It checks playbooks for practices and behavior that can potentially be improved. In particular it uses a directory with rules, implemented as Python scripts. You can program an extra directory with rules yourself if you want to check certain behavior.
 
 [ansible-lint rules](https://ansible-lint.readthedocs.io/en/latest/default_rules/)
