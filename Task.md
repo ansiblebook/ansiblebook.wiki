@@ -1,0 +1,1 @@
+The unit of work in an Ansible play. A task specifies a module and its arguments, as well as an optional name and some additional optional parameters.
