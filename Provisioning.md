@@ -1,0 +1,2 @@
+In the context of public clouds, such as Microsoft Azure, provisioning refers to spinning up things like virtual machine instances, software defined networks, or cloud-native software as a service (SaaS). Ansible has modules for talking to the Azure RM API, but the many cloud teams prefer the tool Terraform by Hashicorp. Terraform is better equipped to orchestrate state changes in cloud infrastucture. Once the virtual machines exist however, Ansible is often used to enforce the desired state of the system.
+
