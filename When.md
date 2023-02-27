@@ -1,0 +1,1 @@
+An optional **conditional** statement attached to a task that is used to determine if the task should run or not. If the expression following the when: keyword evaluates to false, the task will be ignored.
