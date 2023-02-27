@@ -5,6 +5,4 @@ A project has playbooks including roles that manage software systems based on a 
 * DTAP is usually modeled with Inventories
 * Inventory contains groups of hosts
 
-**Variables**
-* Group properties are described in group_vars
-* Host properties are described in host_vars
+
