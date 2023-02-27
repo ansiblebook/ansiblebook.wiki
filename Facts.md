@@ -10,7 +10,7 @@ Collect facts when needed by executing the `setup:` module. You can tell ansible
   ansible.builtin.assert:
     quiet: true
     that:
-      - "'{{ package }}' {{ package_clause }} ansible_facts.packages"
+      - "'{{ package }}' in ansible_facts.packages"
 
 - name: Gather service facts
   ansible.builtin.service_facts:
