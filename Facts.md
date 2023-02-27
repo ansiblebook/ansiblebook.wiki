@@ -6,12 +6,6 @@ Collect facts when needed by executing the `setup:` module. You can tell ansible
 - name: Gather package facts
   ansible.builtin.package_facts:
 
-- name: Assert package is installed
-  ansible.builtin.assert:
-    quiet: true
-    that:
-      - "'{{ package }}' in ansible_facts.packages"
-
 - name: Gather service facts
   ansible.builtin.service_facts:
 
@@ -24,11 +18,19 @@ Collect facts when needed by executing the `setup:` module. You can tell ansible
 
 - name: Test the service
   when: desired_state == 'present'
-  ansible.builtin.assert:
-    quiet: true
-    that:
-      - ansible_facts.services['{{ service~'.service' }}'].status == 'enabled'
-      - ansible_facts.services['{{ service~'.service' }}'].state == 'running'
+  block:
+    - name: Assert package is installed
+      ansible.builtin.assert:
+      quiet: true
+      that:
+        - "'{{ package }}' in ansible_facts.packages"
+
+    - name: Assert that service is OK
+      ansible.builtin.assert:
+      quiet: true
+      that:
+        - ansible_facts.services['{{ service~'.service' }}'].status == 'enabled'
+        - ansible_facts.services['{{ service~'.service' }}'].state == 'running'
 ```
 
 
