@@ -1,0 +1,1 @@
+Code that executes on the control machine to obtain some configuration data needed by Ansible while a playbook is running.
