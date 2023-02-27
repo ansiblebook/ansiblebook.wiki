@@ -24,13 +24,11 @@ Collect facts when needed by executing the `setup:` module. You can tell ansible
 
 - name: Test the service
   when: desired_state == 'present'
-  block:
-    - name: Assert that service is OK
-      ansible.builtin.assert:
-        quiet: true
-        that:
-          - ansible_facts.services['{{ service~'.service' }}'].status == 'enabled'
-          - ansible_facts.services['{{ service~'.service' }}'].state == 'running'
+  ansible.builtin.assert:
+    quiet: true
+    that:
+      - ansible_facts.services['{{ service~'.service' }}'].status == 'enabled'
+      - ansible_facts.services['{{ service~'.service' }}'].state == 'running'
 ```
 
 
