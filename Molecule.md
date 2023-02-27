@@ -4,4 +4,6 @@ Molecule provides support for testing with multiple instances, operating systems
 
 Molecule encourages an approach that results in consistently developed roles that are well-written, easily understood and maintained.
 
+[Getting started](https://molecule.readthedocs.io/en/latest/getting-started.html)
+
 ![molecule](images/molecule.png)
