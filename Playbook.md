@@ -6,6 +6,9 @@ An Ansible script. It specifies a list of plays and a collection of hosts to exe
 * A project can depend on external/shared roles with Requirements
 * A playbook can run in several ways
 
+
+##Example
+
 ```yaml
 ---
 # Usage: ./motd.yml -l web -i <inventory>
