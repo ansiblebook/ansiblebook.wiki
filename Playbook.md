@@ -6,4 +6,4 @@ An Ansible script. It specifies a list of plays and a collection of hosts to exe
 * A project can depend on external/shared roles with Requirements
 * A playbook can run in several ways
 
-![](images/playbook.yml)
+![](images/playbook.png)
